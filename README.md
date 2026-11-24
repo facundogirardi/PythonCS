@@ -1,5 +1,7 @@
 # Hello Python
 
+Ejercicios del curso [Hello Python de MoureDev](https://github.com/mouredev/Hello-Python), de fundamentos de Python desde cero.
+
 [![Python](https://img.shields.io/badge/Python-3.10+-yellow?style=for-the-badge&logo=python&logoColor=white&labelColor=101010)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.88.0+-00a393?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=101010)](https://fastapi.tiangolo.com)
 [![MongoDB](https://img.shields.io/badge/MongoDB-6.0+-00684A?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=101010)](https://www.mongodb.com)
@@ -40,10 +42,21 @@
 
 ### Backend desde cero
 
-> Código: Directorio "Backend" en el proyecto
+El código del backend con FastAPI y MongoDB está en el repositorio [PythonFastApi](https://github.com/facundogirardi/PythonFastApi).
 
-Para comenzar hay que instalar FastApi con el siguiente comando
+## Cómo ejecutar los ejercicios
 
-Instala FastAPI: pip install "fastapi[all]"
+Requiere Python 3.10 o superior. Las lecciones básicas solo usan la biblioteca estándar. La lección intermedia 9 (manejo de paquetes) usa numpy, pandas y requests:
 
-Para levantar el proyecto : "uvicorn main:app --reload"
+```bash
+python -m venv .venv
+.venv\Scripts\activate          # Linux / macOS: source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Cada lección se ejecuta desde su carpeta, por ejemplo:
+
+```bash
+cd Intermediate
+python 08_python_package_manager.py
+```
