@@ -44,6 +44,11 @@ Ejercicios del curso [Hello Python de MoureDev](https://github.com/mouredev/Hell
 
 El código del backend con FastAPI y MongoDB está en el repositorio [PythonFastApi](https://github.com/facundogirardi/PythonFastApi).
 
+## Objetivo
+
+- Registro de aprendizaje de **Python desde cero**: cada lección del curso es un ejercicio corto y ejecutable.
+- Sirve como material de consulta rápida de la sintaxis y la librería estándar.
+
 ## Cómo ejecutar los ejercicios
 
 Requiere Python 3.10 o superior. Las lecciones básicas solo usan la biblioteca estándar. La lección intermedia 9 (manejo de paquetes) usa numpy, pandas y requests:
@@ -61,7 +66,25 @@ cd Intermediate
 python 08_python_package_manager.py
 ```
 
+## Flujo de trabajo con Git
+
+- `main` es la rama estable: siempre compila y pasa los tests.
+- Cada cambio se hace en una rama corta que sale de `main`, con un prefijo según el tipo: `feat/`, `fix/`, `docs/` o `chore/`.
+- Los commits son chicos y describen qué cambia y por qué (por ejemplo, `fix: redondeo de importes negativos`).
+- Se abre un Pull Request contra `main` y se mergea después de revisarlo. Este repo no tiene CI: son scripts sueltos de práctica.
+
+```bash
+git switch main && git pull
+git switch -c feat/mi-cambio
+# cambios + tests; antes de subir, lo mismo que corre el CI:
+python Basic/00_helloworld.py   # cualquier ejercicio se corre así
+git add -A && git commit -m "feat: descripción del cambio"
+git push -u origin feat/mi-cambio
+gh pr create --fill
+```
+
 <!-- portfolio:start -->
+
 ---
 
 ### Más proyectos
